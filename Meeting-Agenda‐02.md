@@ -1,6 +1,6 @@
 # Meeting Agenda
 
-### Date/Location: 15 September 2023
+### Date/Location: 15 September 2023, Google Meet
 
 # Information Updates/Reminders
 
