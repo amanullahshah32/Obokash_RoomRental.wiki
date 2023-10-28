@@ -20,3 +20,8 @@
 ![6](https://github.com/amanullahshah32/Obokash_RoomRental/assets/141955408/8d290052-778d-47dc-8eb6-d50bf5963bdb)
 ![7](https://github.com/amanullahshah32/Obokash_RoomRental/assets/141955408/8676ff0c-0b9a-4bc6-b7c4-03420b1cc35c)
 ![8](https://github.com/amanullahshah32/Obokash_RoomRental/assets/141955408/8e9a72c2-fcc5-4290-b33f-257c3e49bb05)
+
+
+## Design pattern
+### MVT (MODEL-VIEW-TEMPLATE) which is a subset of MVC (MODEL-VIEW-CONTROLLER)
+![MVC-3](https://github.com/amanullahshah32/Obokash_RoomRental/assets/141955408/39c0d070-ab67-4cca-ae2b-6f1ede14546d)
