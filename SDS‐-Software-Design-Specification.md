@@ -226,3 +226,5 @@ If the user's review exceeds word limits, the system displays an error message a
 
 ##
 ![class diagram_final drawio](https://github.com/amanullahshah32/Obokash_RoomRental/assets/141955408/f4d1cec2-6b31-4dd9-a0c7-b2159aa99218)
+
+![models](https://github.com/amanullahshah32/Obokash_RoomRental/assets/141955408/12312d3b-1c42-405d-993d-027aa550e3f9)
